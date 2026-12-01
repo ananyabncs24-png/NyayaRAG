@@ -1,4 +1,4 @@
-Dimport json
+import json
 import time
 import chromadb
 from huggingface_hub import InferenceClient

@@ -64,7 +64,7 @@ with open(output_csv_file, 'a', newline='', encoding='utf-8') as f:
 
     for i, row in tqdm(df.iterrows(), total=df.shape[0]):
         summarized_text = row["summarized_text"]   ### MENTION THE COLUMN NAME WITH INPUT DATA ###
-        relevant_statues = row["sections"]  ### MENTION THE COLUMN NAME WITH STATUTES DATA ###
+        relevant_statutes = row["sections"]  ### MENTION THE COLUMN NAME WITH STATUTES DATA ###
         prompt = f"""
         You are a legal expert tasked with making a judgment about whether an appeal should be accepted or rejected based on the provided summary of the case and relevant statutes. Your task is to evaluate whether the appeal should be accepted (1) or rejected (0) based on the case proceedings and the applicable legal provisions provided below.
 

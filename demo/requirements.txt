@@ -1,0 +1,8 @@
+gradio
+requests
+huggingface_hub
+pdfplumber
+pytesseract
+chromadb
+ijson
+tqdm
